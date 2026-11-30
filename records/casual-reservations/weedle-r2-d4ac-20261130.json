@@ -1,12 +1,12 @@
 {
  "note": "일상컷 예약 — tools/casual-ledger.py reserve 가 쓴다. 손으로 쓰거나 고치지 않는다(캐릭터마다 도장 stamp — 고치면 verify·관리기가 막는다). 세션 하나 = 파일 하나라 push 가 엇갈려도 남의 예약을 지우지 않는다. 24시간 지나면 읽지 않는다.",
  "session": "weedle-r2-d4ac-20261130",
- "at": "2026-11-30T23:06:37+09:00",
+ "at": "2026-11-30T23:18:16+09:00",
  "characters": [
   {
    "species": "weedle-20261130",
    "card": "뿔충이",
-   "at": "2026-11-30T23:06:37+09:00",
+   "at": "2026-11-30T23:18:16+09:00",
    "cuts": [
     {
      "cut": 1,
@@ -58,7 +58,8 @@
       "deep V neckline",
       "cropped hem"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 2,
@@ -111,7 +112,8 @@
       "plunging neckline",
       "strapless top"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 3,
@@ -162,7 +164,8 @@
       "sweetheart neckline",
       "cutout waist"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 4,
@@ -216,7 +219,8 @@
       "deep V neckline",
       "halter neck"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 5,
@@ -267,7 +271,8 @@
       "plunging neckline",
       "backless"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 6,
@@ -320,7 +325,8 @@
       "sweetheart neckline",
       "high-cut leg"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 7,
@@ -328,8 +334,8 @@
      "era": "now",
      "place": "lecture_hall",
      "weather": "",
-     "time": "dusk",
-     "moment": "",
+     "time": "overcast",
+     "moment": "flour_cheek",
      "event": "",
      "evkind": "",
      "light": "",
@@ -340,21 +346,25 @@
      "item": "bridal_prep_robe",
      "posture": "stand",
      "support": "none",
-     "frame": "face_close",
-     "body": "front",
-     "head": "with_body",
-     "camera": "low",
-     "right": "shush",
+     "frame": "chest_up",
+     "body": "front_3q",
+     "head": "tilt",
+     "camera": "eye",
+     "right": "prop",
      "left": "out",
-     "use": "",
+     "use": "lipstick_apply",
      "legs": "",
-     "gaze": "camera",
-     "expr": "soft_smile",
-     "preset": "shush_close",
-     "turn": "front",
+     "gaze": "",
+     "expr": "sensual",
+     "preset": "raise_chest",
+     "turn": "right",
+     "ostyle": {
+      "acc": "pearls"
+     },
      "aspect": "2:3",
      "ocolor": "ivory",
      "shade": "",
+     "situ": "",
      "axes": {
       "overall_intensity": "strong",
       "skin_exposure": "bold",
@@ -368,9 +378,9 @@
      ],
      "expose": [
       "deep V neckline",
-      "high thigh slit"
+      "backless"
      ],
-     "lead": "place"
+     "lead": "action"
     },
     {
      "cut": 8,
@@ -423,7 +433,8 @@
       "plunging neckline",
       "off-shoulder neckline"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 9,
@@ -472,6 +483,7 @@
       "mini length"
      ],
      "lead": "place",
+     "kept": true,
      "cosplay": {
       "game": "starcraft",
       "character": "Sarah Kerrigan as a Ghost agent",
@@ -530,7 +542,8 @@
       "deep V neckline",
       "side cutouts"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 11,
@@ -583,11 +596,12 @@
       "plunging neckline",
       "open back"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     }
    ],
    "style": "anime_25d_gloss_r2",
-   "stamp": "fbe098ecdda268ca57b714ce07367adfcc9fc081aa7d87ef8be9c2a9c121a607"
+   "stamp": "039da3ebb7bb3f9c9fa3b3ae929bb665965c95118ab41aeda1fe5dc0ef1d6291"
   }
  ]
 }
