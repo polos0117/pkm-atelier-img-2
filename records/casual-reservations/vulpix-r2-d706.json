@@ -1,12 +1,12 @@
 {
  "note": "일상컷 예약 — tools/casual-ledger.py reserve 가 쓴다. 손으로 쓰거나 고치지 않는다(캐릭터마다 도장 stamp — 고치면 verify·관리기가 막는다). 세션 하나 = 파일 하나라 push 가 엇갈려도 남의 예약을 지우지 않는다. 24시간 지나면 읽지 않는다.",
  "session": "vulpix-r2-d706",
- "at": "2026-12-02T08:56:31+09:00",
+ "at": "2026-12-02T08:58:17+09:00",
  "characters": [
   {
    "species": "vulpix-20261202",
    "card": "식스테일",
-   "at": "2026-12-02T08:56:31+09:00",
+   "at": "2026-12-02T08:58:17+09:00",
    "cuts": [
     {
      "cut": 1,
@@ -60,7 +60,8 @@
       "sweetheart neckline",
       "strapless top"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 2,
@@ -114,7 +115,8 @@
       "plunging neckline",
       "halter neck"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 3,
@@ -166,7 +168,8 @@
       "deep V neckline",
       "cutout waist"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 4,
@@ -219,7 +222,8 @@
       "deep V neckline",
       "off-shoulder neckline"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 5,
@@ -272,41 +276,43 @@
       "sweetheart neckline",
       "high-cut leg"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 6,
      "treeV": 2,
      "era": "now",
-     "place": "theme_cafe",
+     "place": "cinema_lobby",
      "weather": "",
-     "time": "dusk",
+     "time": "fluorescent",
      "moment": "",
      "event": "",
      "evkind": "",
      "light": "",
-     "spot": "right_third",
+     "spot": "",
      "depth": "",
-     "view": "",
+     "view": "foreground",
      "ofam": "game_cosplay",
-     "item": "gc_backless",
+     "item": "gc_cutout_dress",
      "posture": "stand",
      "support": "none",
      "frame": "waist_up",
      "body": "front_3q",
      "head": "turn_side",
-     "camera": "eye",
+     "camera": "high",
      "right": "cheek",
      "left": "hip",
      "use": "",
      "legs": "",
      "gaze": "screen_left",
-     "expr": "calm",
+     "expr": "provocative",
      "preset": "cheek_hip_waist",
      "turn": "right",
      "aspect": "2:3",
      "ocolor": "",
      "shade": "",
+     "situ": "",
      "axes": {
       "overall_intensity": "strong",
       "skin_exposure": "bold",
@@ -318,14 +324,14 @@
       "dress"
      ],
      "expose": [
-      "plunging neckline",
-      "backless"
+      "sweetheart neckline",
+      "strapless top"
      ],
-     "lead": "place",
+     "lead": "detail",
      "cosplay": {
-      "game": "genshin_impact",
-      "character": "Collei",
-      "cut": "backless",
+      "game": "world_of_warcraft",
+      "character": "Tyrande Whisperwind",
+      "cut": "cutout_dress",
       "round": 1,
       "source": "game"
      }
@@ -380,7 +386,8 @@
       "sweetheart neckline",
       "side cutouts"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 8,
@@ -431,7 +438,8 @@
       "plunging neckline",
       "high thigh slit"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 9,
@@ -484,7 +492,8 @@
       "deep V neckline",
       "open back"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 10,
@@ -537,7 +546,8 @@
       "sweetheart neckline",
       "mini length"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 11,
@@ -586,11 +596,12 @@
       "plunging neckline",
       "bare midriff"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     }
    ],
    "style": "anime_25d_gloss_r2",
-   "stamp": "45392a05151a309806745ade6d84d2f7d681f3665438f685adaaa566379b1cdf"
+   "stamp": "7065faf5026b2a10bc53012bfb35aac6b261c9229b1a8a480ef86de20b1a9958"
   }
  ]
 }
