@@ -1,12 +1,12 @@
 {
  "note": "일상컷 예약 — tools/casual-ledger.py reserve 가 쓴다. 손으로 쓰거나 고치지 않는다(캐릭터마다 도장 stamp — 고치면 verify·관리기가 막는다). 세션 하나 = 파일 하나라 push 가 엇갈려도 남의 예약을 지우지 않는다. 24시간 지나면 읽지 않는다.",
  "session": "jigglypuff-b3be",
- "at": "2026-12-02T09:16:03+09:00",
+ "at": "2026-12-02T09:22:28+09:00",
  "characters": [
   {
    "species": "jigglypuff-20261202",
    "card": "푸린",
-   "at": "2026-12-02T09:16:03+09:00",
+   "at": "2026-12-02T09:22:28+09:00",
    "cuts": [
     {
      "cut": 1,
@@ -59,7 +59,8 @@
       "sweetheart neckline",
       "bare midriff"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 2,
@@ -109,6 +110,7 @@
       "backless"
      ],
      "lead": "action",
+     "kept": true,
      "cosplay": {
       "game": "demon_slayer",
       "character": "Tengen Uzui",
@@ -167,7 +169,8 @@
       "deep V neckline",
       "cropped hem"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 4,
@@ -222,7 +225,8 @@
       "sweetheart neckline",
       "one-shoulder cut"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 5,
@@ -278,7 +282,8 @@
       "plunging neckline",
       "cutout waist"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 6,
@@ -332,7 +337,8 @@
       "deep V neckline",
       "high thigh slit"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 7,
@@ -384,7 +390,8 @@
       "sweetheart neckline",
       "halter neck"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 8,
@@ -437,7 +444,8 @@
       "plunging neckline",
       "high-cut leg"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 9,
@@ -486,7 +494,8 @@
       "deep V neckline",
       "side cutouts"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 10,
@@ -536,17 +545,18 @@
       "sweetheart neckline",
       "off-shoulder neckline"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 11,
      "treeV": 2,
      "era": "now",
-     "place": "repair_kiosk",
-     "weather": "summer",
+     "place": "museum_workshop",
+     "weather": "rain",
      "time": "noon",
      "moment": "",
-     "event": "cos_seam_fix",
+     "event": "",
      "evkind": "",
      "light": "two_tone",
      "spot": "",
@@ -554,26 +564,31 @@
      "view": "",
      "ofam": "pokemon_costume",
      "item": "pc_bodysuit",
-     "posture": "reach_up",
+     "posture": "lean_in",
      "support": "none",
-     "frame": "environmental",
+     "frame": "chest_up",
      "body": "front_3q",
-     "head": "over_shoulder",
-     "camera": "low",
+     "head": "turn_side",
+     "camera": "high",
      "right": "natural",
      "left": "natural",
      "use": "",
-     "legs": "tiptoe",
-     "gaze": "window",
-     "expr": "pensive",
+     "legs": "",
+     "gaze": "down",
+     "expr": "proud",
      "preset": "",
-     "aspect": "3:2",
+     "turn": "left",
+     "ostyle": {
+      "acc": "hair_clip"
+     },
+     "aspect": "2:3",
      "ocolor": "",
      "shade": "",
+     "situ": "",
      "axes": {
       "overall_intensity": "strong",
       "skin_exposure": "bold",
-      "action_level": "mostly active",
+      "action_level": "balanced",
       "source_influence": "subtle",
       "separates_preference": "prefer separates"
      },
@@ -582,14 +597,14 @@
       "leggings"
      ],
      "expose": [
-      "plunging neckline",
-      "strapless top"
+      "sweetheart neckline",
+      "bare midriff"
      ],
-     "lead": "detail"
+     "lead": "light"
     }
    ],
    "style": "anime_25d_gloss_r2",
-   "stamp": "c8da8787d099dd91fe4624160e826244547057a8c40fa389f4abcf3d29496a50"
+   "stamp": "fa010975a58dc50cd9da5b3deab30e13707e69d7d6652616e91cb4c5736b511d"
   }
  ]
 }
