@@ -1,62 +1,68 @@
 {
  "note": "일상컷 예약 — tools/casual-ledger.py reserve 가 쓴다. 손으로 쓰거나 고치지 않는다(캐릭터마다 도장 stamp — 고치면 verify·관리기가 막는다). 세션 하나 = 파일 하나라 push 가 엇갈려도 남의 예약을 지우지 않는다. 24시간 지나면 읽지 않는다.",
  "session": "mewtwo-20261213-selected1-89bfa6",
- "at": "2026-12-13T15:15:10+09:00",
+ "at": "2026-12-13T15:27:07+09:00",
  "characters": [
   {
    "species": "mewtwo-20261213",
    "card": "뮤츠",
-   "at": "2026-12-13T15:15:10+09:00",
+   "at": "2026-12-13T15:27:07+09:00",
    "cuts": [
     {
      "cut": 1,
      "treeV": 2,
      "era": "now",
-     "place": "flower_market",
+     "place": "gallery_white",
      "weather": "",
-     "time": "neon",
-     "moment": "lipstick_fresh",
+     "time": "fluorescent",
+     "moment": "",
      "event": "",
      "evkind": "",
      "light": "",
      "spot": "",
      "depth": "flat",
      "view": "",
-     "ofam": "drape",
-     "item": "arabian_nights",
-     "posture": "stand",
+     "ofam": "evening",
+     "item": "silk_robe_slip",
+     "posture": "squat",
      "support": "none",
-     "frame": "face_close",
-     "body": "front",
+     "frame": "chest_up",
+     "body": "side",
      "head": "with_body",
-     "camera": "eye",
-     "right": "shush",
-     "left": "out",
+     "camera": "low",
+     "right": "natural",
+     "left": "natural",
      "use": "",
      "legs": "",
      "gaze": "camera",
      "expr": "mildly_annoyed",
-     "preset": "shush_close",
-     "turn": "front",
+     "preset": "",
+     "turn": "left",
+     "ostyle": {
+      "wear": "wrap_side",
+      "fit": "tailored",
+      "pattern": "dot"
+     },
      "aspect": "2:3",
-     "ocolor": "yellow",
-     "shade": "",
+     "ocolor": "brown",
+     "shade": "khaki",
+     "situ": "",
      "axes": {
       "overall_intensity": "strong",
       "skin_exposure": "bold",
-      "action_level": "mostly posed",
+      "action_level": "balanced",
       "source_influence": "subtle",
-      "separates_preference": "prefer separates"
+      "separates_preference": "balanced"
      },
      "garments": [
-      "crop_top",
-      "trousers"
+      "robe",
+      "slip"
      ],
      "expose": [
       "deep V neckline",
-      "one-shoulder cut"
+      "backless"
      ],
-     "lead": "place"
+     "lead": "detail"
     },
     {
      "cut": 2,
@@ -106,6 +112,7 @@
       "backless"
      ],
      "lead": "light",
+     "kept": true,
      "cosplay": {
       "game": "war_of_genesis_3",
       "character": "Joan",
@@ -176,7 +183,8 @@
       "plunging neckline",
       "mini length"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 4,
@@ -231,6 +239,7 @@
       "open back"
      ],
      "lead": "detail",
+     "kept": true,
      "often": [
       "lantern"
      ]
@@ -287,7 +296,8 @@
       "sweetheart neckline",
       "strapless top"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 6,
@@ -342,7 +352,8 @@
       "plunging neckline",
       "high-cut leg"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 7,
@@ -395,7 +406,8 @@
       "deep V neckline",
       "high thigh slit"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 8,
@@ -447,7 +459,8 @@
       "sweetheart neckline",
       "side cutouts"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 9,
@@ -496,7 +509,8 @@
       "plunging neckline",
       "off-shoulder neckline"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 10,
@@ -549,7 +563,8 @@
       "deep V neckline",
       "halter neck"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 11,
@@ -602,13 +617,14 @@
       "cropped hem"
      ],
      "lead": "light",
+     "kept": true,
      "often": [
       "lantern"
      ]
     }
    ],
    "style": "anime_25d_gloss_r2",
-   "stamp": "d5fca5c88a1b52e9d5e561f02153b4cd2c87dc31954a234b1be06a21f4fafe8e"
+   "stamp": "1853b2eece00a20f11bc22eedd259273916f422ed35363cc9331ab9bf6c56ce6"
   }
  ]
 }
