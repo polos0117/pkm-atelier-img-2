@@ -1,12 +1,12 @@
 {
  "note": "일상컷 예약 — tools/casual-ledger.py reserve 가 쓴다. 손으로 쓰거나 고치지 않는다(캐릭터마다 도장 stamp — 고치면 verify·관리기가 막는다). 세션 하나 = 파일 하나라 push 가 엇갈려도 남의 예약을 지우지 않는다. 24시간 지나면 읽지 않는다.",
  "session": "iron-leaves-20261216-cb01",
- "at": "2026-12-16T08:02:34+09:00",
+ "at": "2026-12-16T08:06:15+09:00",
  "characters": [
   {
    "species": "iron-leaves-20261216",
    "card": "무쇠잎새",
-   "at": "2026-12-16T08:02:34+09:00",
+   "at": "2026-12-16T08:06:15+09:00",
    "cuts": [
     {
      "cut": 1,
@@ -60,7 +60,8 @@
       "sweetheart neckline",
       "cropped hem"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 2,
@@ -112,7 +113,8 @@
       "plunging neckline",
       "halter neck"
      ],
-     "lead": "light"
+     "lead": "light",
+     "kept": true
     },
     {
      "cut": 3,
@@ -164,7 +166,8 @@
       "deep V neckline",
       "strapless top"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 4,
@@ -214,7 +217,8 @@
       "sweetheart neckline",
       "one-shoulder cut"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 5,
@@ -263,6 +267,7 @@
       "bare midriff"
      ],
      "lead": "light",
+     "kept": true,
      "cosplay": {
       "game": "fate_grand_order",
       "character": "Baobhan Sith",
@@ -339,7 +344,8 @@
       "deep V neckline",
       "high-cut leg"
      ],
-     "lead": "action"
+     "lead": "action",
+     "kept": true
     },
     {
      "cut": 7,
@@ -349,10 +355,10 @@
      "weather": "",
      "time": "",
      "moment": "",
-     "event": "dress_zip",
+     "event": "hide_peek",
      "evkind": "",
-     "light": "",
-     "spot": "",
+     "light": "low_warm",
+     "spot": "left_third",
      "depth": "",
      "view": "",
      "ofam": "lingerie",
@@ -368,7 +374,7 @@
      "use": "",
      "legs": "",
      "gaze": "",
-     "expr": "determined",
+     "expr": "mischievous",
      "preset": "zg_sleep_close",
      "turn": "",
      "ostyle": {
@@ -378,6 +384,7 @@
      "aspect": "1:1",
      "ocolor": "black",
      "shade": "",
+     "situ": "",
      "axes": {
       "overall_intensity": "strong",
       "skin_exposure": "bold",
@@ -391,9 +398,9 @@
      ],
      "expose": [
       "sweetheart neckline",
-      "high thigh slit"
+      "halter neck"
      ],
-     "lead": "detail"
+     "lead": "light"
     },
     {
      "cut": 8,
@@ -448,6 +455,7 @@
       "cutout waist"
      ],
      "lead": "place",
+     "kept": true,
      "often": [
       "kite"
      ]
@@ -501,7 +509,8 @@
       "deep V neckline",
       "mini length"
      ],
-     "lead": "detail"
+     "lead": "detail",
+     "kept": true
     },
     {
      "cut": 10,
@@ -553,7 +562,8 @@
       "sweetheart neckline",
       "backless"
      ],
-     "lead": "place"
+     "lead": "place",
+     "kept": true
     },
     {
      "cut": 11,
@@ -605,13 +615,14 @@
       "side cutouts"
      ],
      "lead": "action",
+     "kept": true,
      "often": [
       "kite"
      ]
     }
    ],
    "style": "anime_25d_gloss_r2",
-   "stamp": "9ea894fbc803ffc3709afd68bfff75dd58d8eedba692c3e6a63f4daf499e9934"
+   "stamp": "24d9ba3438c45bd8a6c2b399ee4c4f007b38dc4db00b18edc1569b74aa423d74"
   }
  ]
 }
